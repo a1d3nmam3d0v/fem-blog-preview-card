@@ -1,0 +1,19 @@
+{
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Lint: Fix CSS",
+      "type": "shell",
+      "command": "npm run lint:fix",
+      "group": "none",
+      "problemMatcher": []
+    },
+    {
+      "label": "Lint: Check CSS",
+      "type": "shell",
+      "command": "npm run lint",
+      "group": "none",
+      "problemMatcher": []
+    }
+  ]
+}

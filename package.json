@@ -1,0 +1,13 @@
+{
+  "name": "fem-blog-preview-card",
+  "private": true,
+  "version": "1.0.0",
+  "scripts": {
+    "lint": "stylelint \"**/*.css\"",
+    "lint:fix": "stylelint \"**/*.css\" --fix"
+  },
+  "devDependencies": {
+    "stylelint": "^16.25.0",
+    "stylelint-order": "^7.0.0"
+  }
+}

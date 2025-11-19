@@ -1,0 +1,7 @@
+[
+  {
+    "key": "alt+shift+l",
+    "command": "workbench.action.tasks.runTask",
+    "args": "Lint: Fix CSS"
+  }
+]
