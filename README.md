@@ -65,6 +65,7 @@ All design values are centralized as CSS variables, making theming and adjustmen
 --text-preset-1: var(--fw-800) var(--clamp-1) / var(--lh) var(--ff);
 --text-preset-2: var(--fw-500) var(--clamp-2) / var(--lh) var(--ff);
 --text-preset-3: var(--fw-500) var(--clamp-3) / var(--lh) var(--ff);
+--text-preset-4: var(--fw-800) var(--clamp-3) / var(--lh) var(--ff);
 ```
 
 These presets are then applied throughout the component:
